@@ -1,11 +1,3 @@
-## Windows Components
-- [ ] Action Center
-- [ ] Desktop
-- [ ] Search
-- [ ] Start
-- [ ] Taskbar
-- [ ] Task View
-
 ## Windows Apps
 - [ ] Alarms & Clock
 - [ ] Calculator
