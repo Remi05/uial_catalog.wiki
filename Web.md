@@ -17,6 +17,9 @@
 
 ## Messaging
 - [ ] Messenger
+- [ ] Telegram
+- [ ] WeChat
+- [ ] WhatsApp
 
 ## News
 - [ ] Google News
@@ -47,4 +50,5 @@
 ## Storage
 - [ ] DropBox
 - [ ] Google Drive
+- [ ] iCloud
 - [ ] OneDrive
