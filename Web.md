@@ -1,19 +1,33 @@
+## Dictionaries
+- [ ] Britannica
+- [ ] Dictionary.com
+- [ ] Merriam-Webster
+- [ ] Urban Dictionary
+
 ## Emails
 - [ ] Gmail
 - [ ] Outlook
+- [ ] Yahoo
 
 ## Entertainment
 - [ ] Amazon Prime Video
+- [ ] AOL
+- [ ] CBS Sports
 - [ ] Crave TV
+- [ ] ESPN
 - [ ] Google Podcast
 - [ ] HBO Max
 - [ ] Hulu
 - [ ] Netflix
+- [ ] NPR
 - [ ] Spotify
+- [ ] Twitch
 - [ ] Youtube
 
 ## Maps
+- [ ] Bing Maps
 - [ ] Google Maps
+- [ ] MapQuest
 
 ## Messaging
 - [ ] Messenger
@@ -22,7 +36,15 @@
 - [ ] WhatsApp
 
 ## News
+- [ ] CNet
+- [ ] CNN
 - [ ] Google News
+- [ ] IGN
+- [ ] HuffPost
+- [ ] MSN News
+- [ ] The Guardian
+- [ ] NY Times
+- [ ] USA Today
 
 ## Notes
 - [ ] Google Keep
@@ -37,7 +59,11 @@
 ## Shopping
 - [ ] Amazon
 - [ ] Bestbuy
+- [ ] Craigslist
 - [ ] eBay
+- [ ] Etsy
+- [ ] HomeDepot
+- [ ] Macy's
 - [ ] Target
 - [ ] Walmart
 
@@ -45,10 +71,29 @@
 - [ ] Facebook
 - [ ] Instagram
 - [ ] Pinterest
+- [ ] Reddit
 - [ ] Twitter
 
+## Software Development
+- Bitbucket
+- GitHub
+- GitLab
+- Jirra
+- SourceForge
+- Stack Overflow
+- Trello
+
 ## Storage
-- [ ] DropBox
+- [ ] Dropbox
 - [ ] Google Drive
 - [ ] iCloud
 - [ ] OneDrive
+
+## Travel
+- [ ] Expedia
+- [ ] TripAdvisor
+
+## Wiki
+- [ ] Fandom
+- [ ] Gamepedia
+- [ ] Wikipedia
