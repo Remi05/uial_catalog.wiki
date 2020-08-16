@@ -106,6 +106,10 @@
 - [ ] Pinterest
 - [ ] Twitter
 
+## Storage
+- [ ] Dropbox
+- [ ] iCloud
+
 ## Text Editors
 - [ ] Notepad
 - [ ] Notepad++
