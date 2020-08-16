@@ -106,6 +106,12 @@
 - [ ] Pinterest
 - [ ] Twitter
 
+## Software Development
+- [ ] GitKraken
+- [ ] JetBrains IDEs
+- [ ] Visual Studio
+- [ ] VS Code
+
 ## Storage
 - [ ] Dropbox
 - [ ] iCloud
@@ -114,7 +120,6 @@
 - [ ] Notepad
 - [ ] Notepad++
 - [ ] Sublime Text
-- [ ] VS Code
 
 ## Video Games Stores
 - [ ] Battle.net
